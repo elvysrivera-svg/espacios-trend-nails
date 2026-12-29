@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="es-PR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Precios · Trend Nails Salon</title>
+<link rel="icon" href="logo-aro.svg">
+<style>
+  *{box-sizing:border-box;margin:0}
+  body{background:#000;color:#F2F2F2;font:500 18px/1.3 Montserrat,"Segoe UI",system-ui,-apple-system,sans-serif;padding:24px 20px 32px}
+  main{max-width:460px;margin:0 auto}
+  img{display:block;width:72px;height:72px;margin:0 auto 16px}
+  table{width:100%;border-collapse:collapse}
+  thead th{font-size:14px;font-weight:500;color:#C8C8C8;padding:0 0 8px;text-align:left}
+  thead th:last-child{text-align:right}
+  tbody th,tbody td{padding:14px 0;border-top:1px solid #2A2723;vertical-align:baseline}
+  tbody th{font-weight:500;text-align:left;padding-right:16px}
+  tbody td{text-align:right;font-weight:700;font-size:20px;color:#C5A572;font-variant-numeric:tabular-nums;white-space:nowrap}
+  .buscar{position:sticky;top:0;z-index:1;background:#000;padding:8px 0}
+  input{width:100%;height:52px;border:1px solid #6B6357;border-radius:12px;background:#0E0E0D;color:#F2F2F2;font:inherit;padding:0 16px}
+  input::placeholder{color:#A8A39A;opacity:1}
+  .cats{display:flex;flex-wrap:wrap;gap:8px;padding:8px 0 16px}
+  button{min-height:44px;border:1px solid #4A443B;border-radius:22px;background:none;color:#F2F2F2;font:inherit;font-size:16px;padding:0 16px;cursor:pointer}
+  button[aria-pressed=true]{background:#C5A572;border-color:#C5A572;color:#000;font-weight:700}
+  :focus-visible{outline:2px solid #C5A572;outline-offset:2px}
+  tbody .g{font-size:22px;font-weight:700;padding:28px 0 12px;border-top:0}
+  .nada{padding:32px 0;text-align:center}
+  .nada button{margin-top:16px}
+  [hidden]{display:none!important}
+</style>
+</head>
+<body>
+<main>
+<img src="logo-aro.svg" alt="Trend Nails Salon" width="72" height="72">
+<div class="buscar" id="buscar" hidden><input id="q" type="search" placeholder="Buscar servicio" aria-label="Buscar servicio" autocomplete="off" enterkeyhint="search"></div>
+<div class="cats" id="cats" hidden role="group" aria-label="Categorías"><button type="button" aria-pressed="true">Todos</button><button type="button" aria-pressed="false">Manos</button><button type="button" aria-pressed="false">Acrílicas</button><button type="button" aria-pressed="false">Gel tips</button><button type="button" aria-pressed="false">Retoques</button><button type="button" aria-pressed="false">Pedicura</button><button type="button" aria-pressed="false">Pies</button><button type="button" aria-pressed="false">Diseños</button><button type="button" aria-pressed="false">Remociones y extras</button><button type="button" aria-pressed="false">Head Spa</button><button type="button" aria-pressed="false">Ofertas</button></div>
+<div class="nada" id="nada" role="status" hidden><p>No hay ninguno con ese nombre.</p><button type="button" id="todos">Ver todos</button></div>
+<table>
+<thead><tr><th scope="col">Servicio</th><th scope="col">Desde</th></tr></thead>
+<tbody data-g="Manos" data-b="manos">
+  <tr><th scope="rowgroup" colspan="2" class="g">Manos</th></tr>
+  <tr data-k="Esmaltado en gel en manos con Builder "><th scope="row">Gel en manos con Builder</th><td>$45</td></tr>
+  <tr data-k="Esmaltado de gel clear "><th scope="row">Gel clear en manos</th><td>$25</td></tr>
+  <tr data-k="Esmaltado regular en manos "><th scope="row">Esmaltado regular en manos</th><td>$15</td></tr>
+  <tr data-k="Manicura sencilla con esmalte clear regular manicure"><th scope="row">Manicura sencilla con esmalte clear regular</th><td>$20</td></tr>
+  <tr data-k="Manicura sencilla con esmalte regular manicure"><th scope="row">Manicura sencilla con esmalte regular</th><td>$25</td></tr>
+  <tr data-k="Manicura con gel clear manicure"><th scope="row">Manicura con gel clear</th><td>$30</td></tr>
+  <tr data-k="Manicura en seco con esmaltado en gel manicure"><th scope="row">Manicura en seco con gel</th><td>$45</td></tr>
+  <tr data-k="Manicura spa con esmaltado regular manicure"><th scope="row">Manicura spa con esmaltado regular</th><td>$38</td></tr>
+  <tr data-k="Manicura spa con esmaltado en gel en color manicure"><th scope="row">Manicura spa con gel en color</th><td>$50</td></tr>
+</tbody>
+<tbody data-g="Acrílicas" data-b="acrilica acrilico extensiones">
+  <tr><th scope="rowgroup" colspan="2" class="g">Acrílicas</th></tr>
+  <tr data-k="Full set sencillo cortas cuadradas uñas"><th scope="row">Full set sencillo cortas cuadradas</th><td>$45</td></tr>
+  <tr data-k="Full set sencillo medianas cuadradas uñas"><th scope="row">Full set sencillo medianas cuadradas</th><td>$55</td></tr>
+  <tr data-k="Full set sencillo largas cuadradas uñas"><th scope="row">Full set sencillo largas cuadradas</th><td>$65</td></tr>
+  <tr data-k="Full set sencillo XL cuadradas uñas"><th scope="row">Full set sencillo XL cuadradas</th><td>$75</td></tr>
+  <tr data-k="Full set regular cortas con esmaltado en gel uñas"><th scope="row">Full set regular cortas con gel</th><td>$55</td></tr>
+  <tr data-k="Full set cortas en acrílico de color uñas"><th scope="row">Full set cortas en acrílico de color</th><td>$55</td></tr>
+  <tr data-k="Full set medianas en acrílico de color uñas"><th scope="row">Full set medianas en acrílico de color</th><td>$65</td></tr>
+  <tr data-k="Full set largas acrílico de color uñas"><th scope="row">Full set largas en acrílico de color</th><td>$70</td></tr>
+  <tr data-k="Full set XL acrílico de color uñas"><th scope="row">Full set XL en acrílico de color</th><td>$75</td></tr>
+  <tr data-k="Full set cortas almond/coffin uñas"><th scope="row">Full set cortas almond/coffin</th><td>$55</td></tr>
+  <tr data-k="Full set medianas almond/coffin uñas"><th scope="row">Full set medianas almond/coffin</th><td>$60</td></tr>
+  <tr data-k="Full set largas almond/coffin uñas"><th scope="row">Full set largas almond/coffin</th><td>$75</td></tr>
+  <tr data-k="Full set dos tonos cortas uñas"><th scope="row">Full set dos tonos cortas</th><td>$60</td></tr>
+  <tr data-k="Full set baby boomer (ombré) uñas"><th scope="row">Full set baby boomer (ombré)</th><td>$60</td></tr>
+  <tr data-k="Full set esculturales medianas uñas"><th scope="row">Full set esculturales medianas</th><td>$75</td></tr>
+</tbody>
+<tbody data-g="Gel tips" data-b="extensiones">
+  <tr><th scope="rowgroup" colspan="2" class="g">Gel tips</th></tr>
+  <tr data-k="Full set gel tips cortas uñas"><th scope="row">Full set gel tips cortas</th><td>$60</td></tr>
+  <tr data-k="Full set gel tips medianas uñas"><th scope="row">Full set gel tips medianas</th><td>$65</td></tr>
+  <tr data-k="Full set gel tips largas uñas"><th scope="row">Full set gel tips largas</th><td>$70</td></tr>
+</tbody>
+<tbody data-g="Retoques" data-b="relleno refill reparar">
+  <tr><th scope="rowgroup" colspan="2" class="g">Retoques</th></tr>
+  <tr data-k="Retoque sencillo con esmalte regular uñas"><th scope="row">Retoque sencillo con esmalte regular</th><td>$35</td></tr>
+  <tr data-k="Retoque sencillo de acrílico de color uñas"><th scope="row">Retoque sencillo de acrílico de color</th><td>$40</td></tr>
+  <tr data-k="Retoque de acrílico sencillo con esmaltado en gel uñas"><th scope="row">Retoque de acrílico sencillo con gel</th><td>$50</td></tr>
+  <tr data-k="Retoque de acrílico de color nuevo uñas"><th scope="row">Retoque de acrílico de color nuevo</th><td>$60</td></tr>
+  <tr data-k="Retoque de dos tonos nuevo uñas"><th scope="row">Retoque de dos tonos nuevo</th><td>$60</td></tr>
+  <tr data-k="Retoque de gel tip con esmaltado en gel uñas"><th scope="row">Retoque de gel tips con gel</th><td>$50</td></tr>
+  <tr data-k="Arreglo de uña en gel rota partida arreglar"><th scope="row">Arreglo de uña en gel</th><td>$3</td></tr>
+  <tr data-k="Arreglo de una (1) uña en acrílico rota partida arreglar"><th scope="row">Arreglo de una uña en acrílico</th><td>$3</td></tr>
+</tbody>
+<tbody data-g="Pedicura" data-b="pies">
+  <tr><th scope="rowgroup" colspan="2" class="g">Pedicura</th></tr>
+  <tr data-k="Pedicura sencilla pedicure"><th scope="row">Pedicura sencilla</th><td>$45</td></tr>
+  <tr data-k="Pedicura sencilla con esmaltado de gel pedicure"><th scope="row">Pedicura sencilla con gel</th><td>$60</td></tr>
+  <tr data-k="Pedicura spa pedicure"><th scope="row">Pedicura spa</th><td>$55</td></tr>
+  <tr data-k="Pedicura spa con esmaltado en gel pedicure"><th scope="row">Pedicura spa con gel</th><td>$65</td></tr>
+  <tr data-k="Pedicura deluxe pedicure"><th scope="row">Pedicura deluxe</th><td>$65</td></tr>
+  <tr data-k="Pedicura deluxe con esmaltado en gel pedicure"><th scope="row">Pedicura deluxe con gel</th><td>$75</td></tr>
+</tbody>
+<tbody data-g="Pies" data-b="">
+  <tr><th scope="rowgroup" colspan="2" class="g">Pies</th></tr>
+  <tr data-k="Esmaltado de gel en pies "><th scope="row">Gel en pies</th><td>$28</td></tr>
+  <tr data-k="Esmaltado regular en pies "><th scope="row">Esmaltado regular en pies</th><td>$15</td></tr>
+  <tr data-k="Cortes de uñas de pies "><th scope="row">Corte de uñas de pies</th><td>$10</td></tr>
+  <tr data-k="Dos tonos en pies "><th scope="row">Dos tonos en pies</th><td>$50</td></tr>
+  <tr data-k="Full set en pies sencillo (acrílico regular) uñas"><th scope="row">Full set en pies sencillo (acrílico regular)</th><td>$35</td></tr>
+  <tr data-k="Full set de acrílico de color en pies uñas"><th scope="row">Full set de acrílico de color en pies</th><td>$45</td></tr>
+  <tr data-k="Retoque de acrílico en pies uñas"><th scope="row">Retoque de acrílico en pies</th><td>$30</td></tr>
+  <tr data-k="Acrílico en dedito gordo del pie "><th scope="row">Acrílico en dedito gordo del pie</th><td>$10</td></tr>
+  <tr data-k="Retoque de dedito gordo en acrílico (ambos) uñas"><th scope="row">Retoque de dedito gordo en acrílico (ambos)</th><td>$4</td></tr>
+  <tr data-k="Retoque en dedito gordo (ambos) con gel uñas"><th scope="row">Retoque en dedito gordo (ambos) con gel</th><td>$29</td></tr>
+</tbody>
+<tbody data-g="Diseños" data-b="diseño nail art">
+  <tr><th scope="rowgroup" colspan="2" class="g">Diseños</th></tr>
+  <tr data-k="Diseños sencillos en dos uñas "><th scope="row">Diseños sencillos en dos uñas</th><td>$5</td></tr>
+  <tr data-k="Diseños sencillos en todas las uñas "><th scope="row">Diseños sencillos en todas las uñas</th><td>$10</td></tr>
+  <tr data-k="Diseños elaborados en todas las uñas "><th scope="row">Diseños elaborados en todas las uñas</th><td>$15</td></tr>
+  <tr data-k="Diseños en relieve (2 uñas) sencillo "><th scope="row">Relieve sencillo en dos uñas</th><td>$8</td></tr>
+  <tr data-k="Diseños en relieve elaborado (todas) "><th scope="row">Relieve elaborado en todas las uñas</th><td>$20</td></tr>
+  <tr data-k="Diseños personalizados (animados, etc.) "><th scope="row">Diseños personalizados (animados, etc.)</th><td>Varía</td></tr>
+</tbody>
+<tbody data-g="Remociones y extras" data-b="extra">
+  <tr><th scope="rowgroup" colspan="2" class="g">Remociones y extras</th></tr>
+  <tr data-k="Remoción de gel quitar remover"><th scope="row">Remoción de gel</th><td>$10</td></tr>
+  <tr data-k="Remoción de gel tips quitar remover"><th scope="row">Remoción de gel tips</th><td>$15</td></tr>
+  <tr data-k="Remoción de acrílico quitar remover"><th scope="row">Remoción de acrílico</th><td>$15</td></tr>
+  <tr data-k="Remoción de uñeros quitar remover"><th scope="row">Remoción de uñeros</th><td>$5</td></tr>
+  <tr data-k="Parafina "><th scope="row">Parafina</th><td>$10</td></tr>
+  <tr data-k="Servicio extra SPA "><th scope="row">Servicio extra SPA</th><td>$15</td></tr>
+</tbody>
+<tbody data-g="Head Spa" data-b="">
+  <tr><th scope="rowgroup" colspan="2" class="g">Head Spa</th></tr>
+  <tr data-k="Head Spa "><th scope="row">Head Spa</th><td>$100</td></tr>
+</tbody>
+<tbody data-g="Ofertas" data-b="oferta especial">
+  <tr><th scope="rowgroup" colspan="2" class="g">Ofertas</th></tr>
+  <tr data-k="Manicura y pedicura (oferta solo los lunes) manicure pedicure"><th scope="row">Manicura y pedicura (solo lunes)</th><td>$85</td></tr>
+  <tr data-k="Pedicura spa (oferta solo los martes) pedicure"><th scope="row">Pedicura spa (solo martes)</th><td>$50</td></tr>
+</tbody>
+</table>
+</main>
+<script>
+(() => {
+  const $ = id => document.getElementById(id), q = $("q"), tabla = document.querySelector("table");
+  const llano = t => t.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+  const grupos = [...document.querySelectorAll("tbody")].map(b => ({b, n: b.dataset.g,
+    f: [...b.querySelectorAll("tr[data-k]")].map(r => ({r, t: llano(r.cells[0].textContent + " " + r.dataset.k + " " + b.dataset.b)}))}));
+  const cats = [...document.querySelectorAll(".cats button")];
+  let cat = "Todos";
+  function pinta(){
+    const ps = llano(q.value).split(/[^a-z0-9]+/).filter(p => p && !/^(de|en|con|el|la|las|los|y)$/.test(p)).map(p => p.length > 3 ? p.replace(/s$/, "") : p);
+    let n = 0;
+    for(const g of grupos){
+      let v = 0;
+      for(const x of g.f){ const si = (cat === "Todos" || cat === g.n) && ps.every(p => x.t.includes(p)); x.r.hidden = !si; v += si; }
+      g.b.hidden = !v; n += v;
+    }
+    cats.forEach(c => c.setAttribute("aria-pressed", c.textContent === cat));
+    $("nada").hidden = n > 0; tabla.hidden = !n;
+    const logo = document.querySelector("img"), tope = logo.offsetTop + logo.offsetHeight + 8; if(scrollY > tope) scrollTo(0, tope);
+  }
+  q.addEventListener("input", () => { cat = "Todos"; pinta(); });
+  q.addEventListener("keydown", e => { if(e.key === "Enter") q.blur(); });
+  cats.forEach(c => c.addEventListener("click", () => { cat = c.textContent; q.value = ""; pinta(); }));
+  $("todos").addEventListener("click", () => { cat = "Todos"; q.value = ""; pinta(); });
+  $("buscar").hidden = $("cats").hidden = false; pinta();
+})();
+</script>
+</body>
+</html>
